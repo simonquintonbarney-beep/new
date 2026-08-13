@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Location Log</string>
+    <string name="start_tracking">Start tracking</string>
+    <string name="tracking_active">Tracking active — logging locations locally</string>
+    <string name="tracking_inactive">Tracking not started</string>
+    <string name="tracking_notification_title">Location log running</string>
+    <string name="history_header">Recent logged locations</string>
+</resources>
